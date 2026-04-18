@@ -1,0 +1,1 @@
+import{a as r,j as e,e as s,O as o}from"./index-CeHPF1Gz.js";function i(){const{data:t}=r(a=>a.authReducer);return t?e.jsxs("div",{children:["Header",e.jsx(o,{}),"Footer"]}):e.jsx(s,{to:"/auth"})}export{i as default};
