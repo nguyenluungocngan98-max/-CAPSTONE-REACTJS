@@ -5,7 +5,7 @@ import detailMovieReducer from "./../pages/HomeTemplate/Detail/slice";
 import authReducer from "./../pages/AdminTemplate/Auth/slice";
 import addUserReducer from "./../pages/AdminTemplate/AddUser/slice";
 import listTicketReducer from "./../pages/HomeTemplate/Checkout/slice";
-
+import registerReducer from "./../pages/HomeTemplate/Register/slice";
 const store = configureStore({
   reducer: {
     // combine reducers here
@@ -15,7 +15,9 @@ const store = configureStore({
     authReducer,
     addUserReducer,
     listTicketReducer,
+    registerReducer,
   },
 });
 
 export default store;
+
